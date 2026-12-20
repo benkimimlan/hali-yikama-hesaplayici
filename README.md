@@ -31,3 +31,4 @@ Hata bildirimi ve önerileriniz için issue açabilirsiniz.
 ## Lisans
 
 MIT
+Canlı uygulama: https://benkimimlan.github.io/hali-yikama-hesaplayici/
